@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://elinmarsh-pins.github.io/elinmarsh-pins/sitemap.xml
